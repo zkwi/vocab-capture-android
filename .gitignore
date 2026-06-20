@@ -1,0 +1,27 @@
+.gradle/
+build/
+app/build/
+
+local.properties
+*.iml
+.idea/
+
+# Android / IDE generated files
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local QA captures
+/*.xml
+qa-*.png
+usercase-*.png
+regression-*.png
+latest-*.png
+latest-*.jpg
+final-*.png
+vocab-v*.png
+ocr-test.png
+cleanup-*.xml
